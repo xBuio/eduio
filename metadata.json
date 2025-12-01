@@ -1,0 +1,7 @@
+{
+  "name": "Copy of Eduio",
+  "description": "A comprehensive, AI-powered study companion for ODTÜ preparatory students, featuring smart notebooks, curriculum tracking, and rigorous assessment modules.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
